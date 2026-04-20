@@ -44,3 +44,8 @@ berkeley-function-call-leaderboard/**/*.lock
 
 # Ignore the wandb cache:
 **/wandb/
+
+# Root-level local experiment artifacts
+/result/
+/score/
+/test_case_ids_to_generate.json
